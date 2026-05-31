@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+env/
+.env
+.ipynb_checkpoints/
+data/raw/
+data/processed/
+outputs/models/
+outputs/*.pkl
+outputs/*.joblib
+outputs/*.pt
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
